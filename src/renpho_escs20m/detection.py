@@ -143,6 +143,7 @@ QN_SCALE_IDENTIFIER_LABELS: dict[int, str] = {
     0x099B: '"QN-Scale", FF:04:00 OUI',
     0x09E9: '"QN-Scale", FF:03:00 OUI',
     0x0216: '"QN-Scale", D8:0B:CB OUI',
+    0x0C4A: '"Renpho-Scale", FF:05:00 OUI',
     0x0C77: '"Renpho-Scale", FF:05:00 OUI (R-MSB01)',
 }
 KNOWN_QN_SCALE_IDENTIFIERS: frozenset[int] = frozenset(QN_SCALE_IDENTIFIER_LABELS)
